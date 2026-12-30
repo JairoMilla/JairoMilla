@@ -1,4 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=JairafaDEV&fontSize=50" width="100%" />
+## 📊 Estadísticas
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JairoMilla&color=blueviolet" alt="Visitas" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=JairoMilla&theme=tokyonight&hide_border=true" alt="Racha" />
+</p>
 
 ## 👋 Hola, soy Jairo
 Desde Chile. Me gusta automatizar tareas, crear apps y aprender a hacer videojuegos.
