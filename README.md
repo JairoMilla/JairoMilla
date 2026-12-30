@@ -1,8 +1,5 @@
 ## 📊 Estadísticas
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JairoMilla&color=blueviolet" alt="Visitas" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=JairoMilla&theme=tokyonight&hide_border=true" alt="Racha" />
 </p>
 
